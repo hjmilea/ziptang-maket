@@ -1,0 +1,26 @@
+{
+  "office": {
+    "name": "뜨란채공인중개사사무소",
+    "ceo": "이현주",
+    "position": "대표공인중개사",
+    "phone": "031-271-0009",
+    "mobile": "010-7374-9430",
+    "regNo": "41111-2024-00054",
+    "bizNo": "757-07-02947",
+    "address": "수원시 장안구 율전동 546번지 밤꽃마을뜨란채아파트상가동 1층 105호",
+    "kakao": "http://pf.kakao.com/_txfxmPX/chat",
+    "slogan": "",
+    "callMobile": true,
+    "logo": "뜨란채로고.png",
+    "photo": "상체사진.jpg"
+  },
+  "area": "장안구", "팔달구"
+  "color": "#2e7d4f",
+  "regions": [
+    {
+      "code": "41111",
+      "name": "경기 수원시 장안구"
+    }
+  ],
+  "groups": []
+}
